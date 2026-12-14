@@ -3,10 +3,12 @@ class Solution {
         List<Integer> l=new ArrayList<>();
         order(n,0,l);
         return l;
+
+
         
     }
     public static void order(int n,int curr,List<Integer> l){
-        if(curr>n) return;
+        if(curr>n) return ;
         if(curr!=0) l.add(curr);
 
         int i=0;
